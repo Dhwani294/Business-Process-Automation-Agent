@@ -16,7 +16,6 @@ An AI-powered Business Process Automation platform that converts plain-English w
 - 📦 Production-ready project structure
 
 ---
-
 ## 🛠 Tech Stack
 
 ### Backend
